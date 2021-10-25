@@ -2577,6 +2577,17 @@
       <field name="course" type="float" unit="deg" format="%.1f"/>
     </message>
 
+    <message name="TARGET_ATT" id="58" link="forwarded">
+      <description>
+        Target atttitude and thrust to track.
+      </description>
+      <field name="ac_id" type="uint8"/>
+      <field name="phi" type="float" unit="rad"/>
+      <field name="theta" type="float" unit="rad"/>
+      <field name="psi" type="float" unit="rad"/>
+      <field name="thrust" type="float" unit="pprz"/>
+    </message>
+
     <message name="SMARTPROBE" id="60" link="forwarded">
       <description>
         Data from SmartProbe 5-hole probe sensor for wind and turbulence measurements
